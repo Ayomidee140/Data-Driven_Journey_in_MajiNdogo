@@ -1,1 +1,1 @@
-# Data-Driven_Journey_in_MajiNdogo
+# Data-Driven_Journey_in_Maji_Ndogo
