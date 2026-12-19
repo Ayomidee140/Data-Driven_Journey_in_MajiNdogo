@@ -166,9 +166,11 @@ WHERE biological > 0.01 AND results = 'Clean';
 
 ## 👤 Author
 
-**[Your Name]**
-📍 Kano, Nigeria
-🔗 [LinkedIn](https://www.linkedin.com/in/your-profile) · 💻 [GitHub](https://github.com/your-username) · 📧 your.email@example.com
+**[Nwobi Ayomide]**
+📍 Lagos, Nigeria
+🔗 [LinkedIn](www.linkedin.com/in/ayomide-nwobi-analytics)
+
+ · 💻 [GitHub](https://github.com/your-username) · 📧 nwobi140@gmail.com
 
 ---
 
